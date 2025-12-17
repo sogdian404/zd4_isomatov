@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">pr19_1_karamov</string>
+    <string name="title">TÍTULO</string>
+    <string name="enter_a_title_for_the_crime">Introduzca un título para el delito</string>
+    <string name="details">Detalles</string>
+    <string name="solved">Resuelto</string>
+</resources>

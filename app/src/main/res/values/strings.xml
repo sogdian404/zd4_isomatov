@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="title">TITLE</string>
+    <string name="enter_a_title_for_the_crime">Enter a title for the crime</string>
+    <string name="details">Details</string>
+    <string name="solved">Solved</string>
+    <string name="crime_discovered" translatable="false">%1$s! The crime was discovered on %2$s. %3$s, and %4$s</string>
+    <string name="case_solved" translatable="false">The case is solved</string>
+    <string name="case_not_solved" translatable="false">The case is not solved</string>
+    <string name="case_no_suspect" translatable="false">there is no suspect</string>
+    <string name="case_suspect" translatable="false">the suspect is %s</string>
+    <string name="send_crime" translatable="false">Send crime</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+</resources>
